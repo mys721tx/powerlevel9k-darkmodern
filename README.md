@@ -11,6 +11,8 @@ on VS Code's
 Based on [powerlevel9k-darkplus](https://github.com/mys721tx/powerlevel9k-darkplus).
 It uses hex colors, so the terminal needs 24-bit color.
 
+See also [powerlevel9k-dark2026](https://github.com/mys721tx/powerlevel9k-dark2026).
+
 ## Usage
 
 ### With [Zinit](https://github.com/zdharma-continuum/zinit)
